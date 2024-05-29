@@ -1,6 +1,8 @@
 Zeever is an initiative to create a new opinionated theme for Backdrop CMS to serve the interests of Digital Agencies and related businesses.
 
-By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind and may not work well with all layouts or be as flexible as other contributed Backdrop themes. 
+By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind and may not work well with all layouts or be as flexible as other contributed Backdrop themes.
+
+We are inviting others to provide feedback, ideas, and PR contributions very early in the development of this project. For now, let's keep all issues for THEME and MODULE in this issue queue: https://github.com/stpaultim/zeever/issues 
 
 ## Goals
 
