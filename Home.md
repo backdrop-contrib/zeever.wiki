@@ -6,7 +6,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 
 ## Goals
 
-* To experiment with mixing a theme, [a complementary module](https://github.com/stpaultim/zeever_config), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for use by a Digital Agency or related business. 
+* To experiment with mixing a theme, [a complementary module](https://github.com/stpaultim/zeever_config), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for use by a Digital Agency or related business. Something like an install profile, but something you can add to an existing site.
 * To push the boundaries of "recipes" for Backdrop CMS. 
 * To encourage experimentation and ideas to make it eaiser to build "no-code" websites with Backdrop CMS. 
 * To make this project work as best as possible within the limitations currently provided by Backdrop CMS core. We hope to inspire improvements in Backdrop core, but not allow progress on new features in core to block development of this theme and it's associated module.
