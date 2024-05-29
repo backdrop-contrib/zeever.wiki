@@ -14,6 +14,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 ## Guidelines to help shape the project
 
 * To use the Zeever theme for Wordpress as our guide, but to allow ourselves to make small or large changes to meet the needs of this project. We should stay close to the Zeever theme only in so far as it helps move us along without the need to make large design decisions, but still feel free to make changes as needed.
+* We MAY work under the assumption that the Zeever Config module is being installed in a relatively fresh site. We do not need to constrain ourselves by trying to avoid namespace problems. This module is intended to be used early in the development process for a site when there is a little existing configuration that one might collide with.
 
 ## Background
 
