@@ -11,4 +11,4 @@ Zeever is an initiative to create a new opinionated theme for Backdrop CMS to se
 This theme is intended to be an idea fork of a Wordpress theme with the same name. 
 https://gutenverse.com/demo?name=zeever
 
-We refer to this as an idea fork, rather than a port or code fork, because at this point in the development of the theme, we have not yet decide to take any code directly. Rather, we may simply rebuild the theme based upon it's design and functionality. 
+We refer to this as an idea fork, rather than a port or code fork, because at this point in the development of this theme, we have not yet decided to take any code directly. Rather, we may simply rebuild the theme based upon it's design and functionality. 
