@@ -14,3 +14,10 @@ This theme is intended to be an idea fork of a Wordpress theme with the same nam
 https://gutenverse.com/demo?name=zeever
 
 We refer to this as an idea fork, rather than a port or code fork, because at this point in the development of this theme, we have not yet decided to take any code directly. Rather, we may simply rebuild the theme based upon it's design and functionality. 
+
+## Combining theme, module, and recipe
+
+The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with a "Zeever Config" module. The Zeever Config module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
+
+As much as possible, we will leave any code or sample content to the Zeever Config module, keeping recipes as clean as possible (clean = config files only). 
+
