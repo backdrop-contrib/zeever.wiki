@@ -17,6 +17,10 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 * We MAY work under the assumption that the Zeever Config module is being installed in a relatively fresh site. We do not need to constrain ourselves by trying to avoid namespace problems. This module is intended to be used early in the development process for a site when there is a little existing configuration that one might collide with.
 * We do NOT expect there to be an "uninstall" path for this module or the recipes that come with it. We will provide instructions on how to test the module before installing it on a site where it might be difficult to remove.
 
+## Contribution / Participation
+
+We encourage feedback and participation in this project (in it's currently location). We would like to learn from others and stimulate community discussion on best practices and expectations for this kind of project. We are setting this project up initially outside of the Backdrop CMS contrib space, until it's moved far enough along that it can reasonably be used or tested by the community. However, our goal will be to move this to contrib, once we think it's ready for broader testing. 
+
 ## Background
 
 This theme is intended to be an idea fork of a Wordpress theme with the same name. 
