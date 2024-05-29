@@ -19,5 +19,5 @@ We refer to this as an idea fork, rather than a port or code fork, because at th
 
 The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with a "Zeever Config" module. The Zeever Config module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
 
-As much as possible, we will leave any code or sample content to the Zeever Config module, keeping recipes as clean as possible (clean = config files only). 
+As much as possible, we will leave any code or sample content to the Zeever Config module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Zeever Config module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
 
