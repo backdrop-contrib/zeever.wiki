@@ -10,6 +10,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 * To push the boundaries of "recipes" for Backdrop CMS. 
 * To encourage experimentation and ideas to make it eaiser to build "no-code" websites with Backdrop CMS. 
 * To make this project work as best as possible within the limitations currently provided by Backdrop CMS core. We hope to inspire improvements in Backdrop core, but not allow progress on new features in core to block development of this theme and it's associated module.
+* To use the Zeever theme for Wordpress as our guide, but to allow ourselves to make small or large changes to meet the needs of this project. We should stay close to the Zeever theme only in so far as it helps move us along without the need to make large design decisions, but still feel free to make changes as needed.
 
 ## Background
 
