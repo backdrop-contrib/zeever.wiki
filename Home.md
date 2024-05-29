@@ -22,5 +22,8 @@ The intention is that this theme will be built with specific functionality in mi
 
 As much as possible, we will leave any code or sample content to the Zeever Config module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Zeever Config module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
 
-At completion, it should be possible to use either the Zeever theme or the Zeever Config module on their own. But, we expect that they will both be most useful when used in combination. 
+At completion, it should be possible to use either the Zeever theme or the Zeever Config module on their own. But, we expect that they will both be most useful when used in combination.
+ 
+![image](https://github.com/stpaultim/zeever/assets/3144571/b5452d80-2e59-4476-bad6-f3f85dd23763)
+
 
