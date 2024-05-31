@@ -6,7 +6,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 
 ## Goals
 
-* To experiment with mixing a theme, [a complementary module](https://github.com/stpaultim/zeever_config), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for a specific use case (in this case, a Digital Agency). Something like an install profile, but something you can add to an existing site.
+* To experiment with mixing a theme, [a complementary module](https://github.com/stpaultim/digital_agency), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for a specific use case (in this case, a Digital Agency). Something like an install profile, but something you can add to an existing site.
 * To push the boundaries of "recipes" for Backdrop CMS. 
 * To encourage experimentation and ideas to make it eaiser to build "no-code" websites with Backdrop CMS. 
 * To make this project work as best as possible within the limitations currently provided by Backdrop CMS core. We hope to inspire improvements in Backdrop core, but not allow progress on new features in core to block development of this theme and it's associated module.
@@ -31,7 +31,7 @@ We refer to this as an idea fork, rather than a port or code fork, because at th
 
 ## Combining theme, module, and recipe
 
-The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with a "[Zeever Config](https://github.com/stpaultim/zeever_config)" module. The Zeever Config module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
+The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with a "[Digital Agency](https://github.com/stpaultim/digital_agency)" module. The Zeever Config module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
 
 As much as possible, we will leave any code or sample content to the Zeever Config module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Zeever Config module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
 
