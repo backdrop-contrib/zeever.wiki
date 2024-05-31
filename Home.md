@@ -31,11 +31,11 @@ We refer to this as an idea fork, rather than a port or code fork, because at th
 
 ## Combining theme, module, and recipe
 
-The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with the "[Digital Agency](https://github.com/stpaultim/digital_agency)" package/module. The Zeever Config module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
+The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with the "[Digital Agency](https://github.com/stpaultim/digital_agency)" package/module. The Digital Agency package/module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
 
-As much as possible, we will leave any code or sample content to the Zeever Config module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Zeever Config module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
+As much as possible, we will leave any code or specific sample content to the Digital Agency package/module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Digital Agency package/module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
 
-At completion, it should be possible to use either the Zeever theme or the Zeever Config module on their own. But, we expect that they will both be most useful when used in combination.
+At completion, it should be possible to use either the Zeever theme or the Digital Agency package/module on their own. But, we expect that they will both be most useful when used in combination. More than one theme might support the Digital Agency package/module.
  
 ![image](https://github.com/stpaultim/zeever/assets/3144571/b5452d80-2e59-4476-bad6-f3f85dd23763)
 
