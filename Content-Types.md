@@ -6,7 +6,7 @@ Content types already provided by core:
 * Cards 
 
 New content types to be provided by recipes:
-* Projects
+* [Projects](https://github.com/backdrop-contrib/portfolio_projects_recipe)
 * [Services](https://github.com/stpaultim/services_recipe)
 * [Testimonials](https://backdropcms.org/project/testimonial_recipe)
 * [FAQs](https://backdropcms.org/project/faq_recipe)
