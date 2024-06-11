@@ -6,7 +6,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 
 ## Goals
 
-* To experiment with mixing a theme, [a complementary module](https://github.com/stpaultim/digital_agency), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for a specific use case (in this case, a Digital Agency). Something like an install profile, but something you can add to an existing site.
+* To experiment with mixing a theme, [a complementary module](https://github.com/backdrop-contrib/digital_agency), and config recipes to allow someone to quickly spin-up an attractive and functional website with sample content, suitable for a specific use case (in this case, a Digital Agency). Something like an install profile, but something you can add to an existing site.
 * To push the boundaries of "recipes" for Backdrop CMS. 
 * To encourage experimentation and ideas to make it eaiser to build "no-code" websites with Backdrop CMS. 
 * To make this project work well with the features and methods of Backdrop CMS core and through development of this theme and it's associated module inspire improvements in Backdrop core. We should not let limitations in core block development of this theme and it's associated module.
