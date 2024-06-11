@@ -1,8 +1,8 @@
 Zeever is an initiative to create a new opinionated theme for Backdrop CMS to serve the interests of Digital Agencies and related businesses.
 
-By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind and may not work well with all layouts or be as flexible as other contributed Backdrop themes. In addition to creating a theme, we envision a complimentary "config" module that provides some functionality and sample content.
+By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind. While we will try to support all of the core layouts, our focus with this theme is the specific configuration and content provided by the "[Digital Agency](https://github.com/backdrop-contrib/digital_agency)" recipe package.
 
-We are inviting others to provide feedback, ideas, and PR contributions very early in the development of this project. For now, let's keep all issues for THEME and MODULE in this issue queue: https://github.com/stpaultim/zeever/issues 
+We are inviting others to provide feedback, ideas, and PR contributions very early in the development of this project. For now, let's keep all issues for THEME and MODULE in this issue queue: https://github.com/backdrop-contrb/zeever/issues 
 
 ## Goals
 
@@ -10,7 +10,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 * To push the boundaries of "recipes" for Backdrop CMS. 
 * To encourage experimentation and ideas to make it eaiser to build "no-code" websites with Backdrop CMS. 
 * To make this project work well with the features and methods of Backdrop CMS core and through development of this theme and it's associated module inspire improvements in Backdrop core. We should not let limitations in core block development of this theme and it's associated module.
-* To make it possible to spin-up a working Zeever styled site by installing and enabling nothing more than the Zeever theme and Zeever Config module and dependencies. These two actions should be enough to have a fully working site.
+* To make it possible to spin-up a working Zeever styled site by installing and enabling nothing more than the Zeever theme along with the Digital Agency recipe package and dependencies. These two actions should be enough to have a fully working site.
 
 ## Guidelines to help shape the project
 
@@ -29,9 +29,9 @@ https://gutenverse.com/demo?name=zeever
 
 We refer to this as an idea fork, rather than a port or code fork, because at this point in the development of this theme, we have not yet decided to take any code directly. Rather, we may simply rebuild the theme based upon it's design and functionality. 
 
-## Combining theme, module, and recipe
+## Combining theme, recipe package, and regular recipes
 
-The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with the "[Digital Agency](https://github.com/stpaultim/digital_agency)" package/module. The Digital Agency package/module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
+The intention is that this theme will be built with specific functionality in mind and sample content to get started. This theme will come with a recommendation to use it in conjunction with the "[Digital Agency](https://github.com/backdrop-contrib/digital_agency)" package/module. The Digital Agency package/module will be dependent upon specific recipes that will generate content types, fields, views, and other configuration that work well with the theme. 
 
 As much as possible, we will leave any code or specific sample content to the Digital Agency package/module, keeping the related recipes as clean as possible (clean = config files only). The recipes will all provide useful features on their own, with or without Zeever theme or Digital Agency package/module. As much as possible, we will reuse existing config recipes and create new ones as needed to complete this project. 
 
