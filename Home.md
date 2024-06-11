@@ -1,6 +1,12 @@
 Zeever is an initiative to create a new opinionated theme for Backdrop CMS to serve the interests of Digital Agencies and related businesses.
 
-By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind. While we will try to support all of the core layouts, our focus with this theme is the specific configuration and content provided by the "[Digital Agency](https://github.com/backdrop-contrib/digital_agency)" recipe package.
+By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind. While we will try to support all of the core layouts, our focus with this theme is the specific configuration and content provided by the "[Digital Agency](https://github.com/backdrop-contrib/digital_agency)" recipe package and the following recipes which are required by Digital Agency. 
+
+* [FAQ Recipe](https://backdropcms.org/project/faq_recipe)
+* [Contact Us Webform Recipe](https://backdropcms.org/project/contact_us_webform_recipe)
+* [Testimonial Recipe](https://backdropcms.org/project/testimonial_recipe)
+* [Services Recipe](https://backdropcms.org/project/services_recipe)
+* [Portfolio Projects Recipe](https://backdropcms.org/project/portfolio_projects_recipe)
 
 We are inviting others to provide feedback, ideas, and PR contributions very early in the development of this project. For now, let's keep all issues for THEME and MODULE in this issue queue: https://github.com/backdrop-contrb/zeever/issues 
 
