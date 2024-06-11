@@ -20,7 +20,7 @@ We are inviting others to provide feedback, ideas, and PR contributions very ear
 
 ## Contribution / Participation
 
-We encourage feedback and participation in this project (in it's currently location). We would like to learn from others and stimulate community discussion on best practices and expectations for this kind of project. We are setting this project up initially outside of the Backdrop CMS contrib space, until it's moved far enough along that it can reasonably be used or tested by the community. Our goal will be to move this to contrib, once it's ready for broader testing. 
+We encourage feedback and participation in this project. We would like to learn from others and stimulate community discussion on best practices and expectations for this kind of project. 
 
 ## Background
 
