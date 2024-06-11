@@ -1,4 +1,4 @@
-Zeever is an initiative to create a new opinionated theme for Backdrop CMS to serve the interests of Digital Agencies and related businesses.
+Zeever is an initiative to create a new opinionated theme for Backdrop CMS to serve the interests of Digital Agencies and related businesses and is inspired by a [Wordpress Theme by the same name, Zeever](https://gutenverse.com/demo?name=zeever). 
 
 By opinionated, we mean to suggest that the Zeever theme will be designed with specific layouts and functionality in mind. While we will try to support all of the core layouts, our focus with this theme is the specific configuration and content provided by the "[Digital Agency](https://github.com/backdrop-contrib/digital_agency)" recipe package and the following recipes which are required by Digital Agency. 
 
